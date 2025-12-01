@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  app:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2025-12-01T22:36:36.7633959+05:30"
+    description: Static Web hosting
+    digest: c03eecbfd7c5c7664f7eb2df5266a0f45914f84c2524a04cce23423507a96214
+    name: app
+    type: application
+    urls:
+    - app-0.1.0.tgz
+    version: 0.1.0
+generated: "2025-12-01T22:36:36.740711+05:30"
